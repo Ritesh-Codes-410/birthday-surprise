@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Collection of Memories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="photo-page">
+
+    <div class="photo-stars" id="photoStars"></div>
+
+    <main class="gallery-container">
+
+        <header class="gallery-header">
+            <p class="gallery-tag">A LITTLE JOURNEY THROUGH TIME</p>
+
+            <h1>A Collection of Memories</h1>
+
+            <p class="gallery-subtitle">
+                Some moments deserve to stay forever.
+            </p>
+
+            <div class="gallery-decoration">✦ ♡ ✦</div>
+        </header>
+
+        <section class="photo-grid">
+
+            <button class="photo-frame" data-caption="Memory 01">
+                <img src="images/photo1.jpg" alt="Memory 1">
+                <span>Memory 01 ♡</span>
+            </button>
+
+            <button class="photo-frame tall" data-caption="Memory 02">
+                <img src="images/photo2.jpg" alt="Memory 2">
+                <span>Memory 02 ♡</span>
+            </button>
+
+            <button class="photo-frame" data-caption="Memory 03">
+                <img src="images/photo3.jpg" alt="Memory 3">
+                <span>Memory 03 ♡</span>
+            </button>
+
+            <button class="photo-frame wide" data-caption="Memory 04">
+                <img src="images/photo4.jpg" alt="Memory 4">
+                <span>Memory 04 ♡</span>
+            </button>
+
+            <button class="photo-frame" data-caption="Memory 05">
+                <img src="images/photo5.jpg" alt="Memory 5">
+                <span>Memory 05 ♡</span>
+            </button>
+
+            <button class="photo-frame tall" data-caption="Memory 06">
+                <img src="images/photo6.jpg" alt="Memory 6">
+                <span>Memory 06 ♡</span>
+            </button>
+
+            <button class="photo-frame" data-caption="Memory 07">
+                <img src="images/photo7.jpg" alt="Memory 7">
+                <span>Memory 07 ♡</span>
+            </button>
+
+            <button class="photo-frame" data-caption="Memory 08">
+                <img src="images/photo8.jpg" alt="Memory 8">
+                <span>Memory 08 ♡</span>
+            </button>
+
+            <button class="photo-frame wide" data-caption="Memory 09">
+                <img src="images/photo9.jpg" alt="Memory 9">
+                <span>Memory 09 ♡</span>
+            </button>
+
+            <button class="photo-frame" data-caption="Memory 10">
+                <img src="images/photo10.jpg" alt="Memory 10">
+                <span>Memory 10 ♡</span>
+            </button>
+
+        </section>
+
+        <footer class="gallery-footer">
+            EVERY PICTURE HOLDS A LITTLE STORY ♡
+        </footer>
+
+        <button class="video-next" id="videoNext">
+            Continue to Videos →
+        </button>
+
+    </main>
+
+    <!-- ENLARGED PHOTO VIEW -->
+
+    <div class="photo-modal" id="photoModal">
+        <button class="modal-close" id="modalClose"
+                aria-label="Close photo">×</button>
+
+        <img id="modalImage" src="" alt="Enlarged memory">
+
+        <p id="modalCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
